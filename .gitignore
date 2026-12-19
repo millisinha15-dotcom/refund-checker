@@ -1,0 +1,17 @@
+# SOP is the policy source of truth, kept local only.
+Cafe refund SOP.pdf
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
