@@ -1,4 +1,4 @@
-# SOP is the policy source of truth, kept local only.
+﻿# SOP is the policy source of truth, kept local only.
 Cafe refund SOP.pdf
 
 # Python artifacts
@@ -8,6 +8,14 @@ __pycache__/
 .venv/
 venv/
 env/
+
+# Node artifacts
+node_modules/
+package-lock.json
+
+# Local secrets / temp
+.env
+.tmp_sop.txt
 
 # Editors / OS
 .vscode/
